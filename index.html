@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
@@ -17,364 +16,362 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
 
-body {
-background: #F7F3EE;
-color: #2A1F2D;
-font-family: ‘Noto Serif JP’, serif;
-font-weight: 300;
-font-size: 16px;
-line-height: 1.95;
-overflow-x: hidden;
-}
+  body {
+    background: #F7F3EE;
+    color: #2A1F2D;
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.95;
+    overflow-x: hidden;
+  }
 
-/* ── HERO ── */
-.hero {
-background: #1C1230;
-color: #F7F3EE;
-min-height: 100svh;
-display: flex;
-flex-direction: column;
-align-items: center;
-justify-content: center;
-text-align: center;
-padding: 4rem 2rem 3rem;
-position: relative;
-overflow: hidden;
-}
-.hero::before {
-content: ‘’;
-position: absolute;
-inset: 0;
-background: radial-gradient(ellipse at 50% 40%, rgba(180,140,220,0.12) 0%, transparent 70%);
-pointer-events: none;
-}
+  /* ── HERO ── */
+  .hero {
+    background: #1C1230;
+    color: #F7F3EE;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 40%, rgba(180,140,220,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
 
-.hero-eyebrow {
-font-family: ‘Cormorant Garamond’, serif;
-font-style: italic;
-font-size: 1rem;
-letter-spacing: 0.3em;
-color: #D4AF5A;
-margin-bottom: 2rem;
-}
+  .hero-eyebrow {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    letter-spacing: 0.3em;
+    color: #D4AF5A;
+    margin-bottom: 2rem;
+  }
 
-.moon-ring {
-width: clamp(160px, 36vw, 220px);
-height: clamp(160px, 36vw, 220px);
-border-radius: 50%;
-border: 1px solid rgba(212,175,90,0.6);
-display: flex;
-align-items: center;
-justify-content: center;
-margin: 0 auto 2.5rem;
-position: relative;
-animation: pulse-ring 6s ease-in-out infinite;
-}
-.moon-ring::before {
-content: ‘’;
-position: absolute;
-inset: 12px;
-border-radius: 50%;
-border: 1px solid rgba(200,180,240,0.3);
-}
-.moon-inner {
-width: 68%; height: 68%;
-border-radius: 50%;
-background: radial-gradient(ellipse at 38% 35%, #3a2855 0%, #1a0f30 60%, #0a0716 100%);
-display: flex; align-items: center; justify-content: center;
-font-family: ‘Cormorant Garamond’, serif;
-font-size: clamp(2rem, 6vw, 3rem);
-color: #D4AF5A;
-}
-@keyframes pulse-ring {
-0%,100% { box-shadow: 0 0 0 0 rgba(212,175,90,0); }
-50% { box-shadow: 0 0 30px 6px rgba(212,175,90,0.18); }
-}
+  .moon-ring {
+    width: clamp(160px, 36vw, 220px);
+    height: clamp(160px, 36vw, 220px);
+    border-radius: 50%;
+    border: 1px solid rgba(212,175,90,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 2.5rem;
+    position: relative;
+    animation: pulse-ring 6s ease-in-out infinite;
+  }
+  .moon-ring::before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border-radius: 50%;
+    border: 1px solid rgba(200,180,240,0.3);
+  }
+  .moon-inner {
+    width: 68%; height: 68%;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 38% 35%, #3a2855 0%, #1a0f30 60%, #0a0716 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 6vw, 3rem);
+    color: #D4AF5A;
+  }
+  @keyframes pulse-ring {
+    0%,100% { box-shadow: 0 0 0 0 rgba(212,175,90,0); }
+    50% { box-shadow: 0 0 30px 6px rgba(212,175,90,0.18); }
+  }
 
-.hero h1 {
-font-weight: 300;
-font-size: clamp(1.4rem, 4vw, 2.6rem);
-letter-spacing: 0.18em;
-line-height: 1.6;
-color: #FFFFFF;
-margin-bottom: 1rem;
-}
-.hero h1 em {
-display: block;
-font-family: ‘Cormorant Garamond’, serif;
-font-style: italic;
-font-size: clamp(0.9rem, 2.5vw, 1.1rem);
-color: #C8B0E8;
-letter-spacing: 0.25em;
-margin-top: 0.6rem;
-font-weight: 400;
-}
-.hero-desc {
-max-width: 480px;
-font-size: 1rem;
-color: #D8D0EA;
-margin: 1.5rem auto 2.5rem;
-letter-spacing: 0.05em;
-}
-.cta-btn {
-display: inline-block;
-padding: 0.9rem 3rem;
-border: 1px solid #D4AF5A;
-color: #D4AF5A;
-text-decoration: none;
-letter-spacing: 0.2em;
-font-size: 0.95rem;
-font-weight: 400;
-transition: background 0.3s;
-background: transparent;
-}
-.cta-btn:hover { background: rgba(212,175,90,0.15); }
-.cta-btn.dark {
-border-color: #8B5E3C;
-color: #8B5E3C;
-}
-.cta-btn.dark:hover { background: rgba(139,94,60,0.1); }
+  .hero h1 {
+    font-weight: 300;
+    font-size: clamp(1.4rem, 4vw, 2.6rem);
+    letter-spacing: 0.18em;
+    line-height: 1.6;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+  }
+  .hero h1 em {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+    color: #C8B0E8;
+    letter-spacing: 0.25em;
+    margin-top: 0.6rem;
+    font-weight: 400;
+  }
+  .hero-desc {
+    max-width: 480px;
+    font-size: 1rem;
+    color: #D8D0EA;
+    margin: 1.5rem auto 2.5rem;
+    letter-spacing: 0.05em;
+  }
+  .cta-btn {
+    display: inline-block;
+    padding: 0.9rem 3rem;
+    border: 1px solid #D4AF5A;
+    color: #D4AF5A;
+    text-decoration: none;
+    letter-spacing: 0.2em;
+    font-size: 0.95rem;
+    font-weight: 400;
+    transition: background 0.3s;
+    background: transparent;
+  }
+  .cta-btn:hover { background: rgba(212,175,90,0.15); }
+  .cta-btn.dark {
+    border-color: #8B5E3C;
+    color: #8B5E3C;
+  }
+  .cta-btn.dark:hover { background: rgba(139,94,60,0.1); }
 
-.scroll-hint {
-margin-top: 2.5rem;
-font-size: 0.75rem;
-letter-spacing: 0.3em;
-color: #8A7A9A;
-animation: fade-bob 3s ease-in-out infinite;
-}
-@keyframes fade-bob {
-0%,100% { opacity: 0.5; transform: translateY(0); }
-50% { opacity: 1; transform: translateY(5px); }
-}
+  .scroll-hint {
+    margin-top: 2.5rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    color: #8A7A9A;
+    animation: fade-bob 3s ease-in-out infinite;
+  }
+  @keyframes fade-bob {
+    0%,100% { opacity: 0.5; transform: translateY(0); }
+    50% { opacity: 1; transform: translateY(5px); }
+  }
 
-/* ── DIVIDERS ── */
-.divider {
-text-align: center;
-font-size: 1rem;
-letter-spacing: 0.4em;
-color: #9A7A4A;
-padding: 2rem 0;
-background: #F7F3EE;
-}
-.divider-dark {
-text-align: center;
-font-size: 1rem;
-letter-spacing: 0.4em;
-color: #6A5A7A;
-padding: 2rem 0;
-background: #1C1230;
-}
+  /* ── DIVIDERS ── */
+  .divider {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 0.4em;
+    color: #9A7A4A;
+    padding: 2rem 0;
+    background: #F7F3EE;
+  }
+  .divider-dark {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 0.4em;
+    color: #6A5A7A;
+    padding: 2rem 0;
+    background: #1C1230;
+  }
 
-/* ── LIGHT SECTIONS ── */
-.light-section {
-background: #F7F3EE;
-padding: 5rem 2rem;
-}
-.light-section .inner {
-max-width: 660px;
-margin: 0 auto;
-}
+  /* ── LIGHT SECTIONS ── */
+  .light-section {
+    background: #F7F3EE;
+    padding: 5rem 2rem;
+  }
+  .light-section .inner {
+    max-width: 660px;
+    margin: 0 auto;
+  }
 
-.section-label {
-font-family: ‘Cormorant Garamond’, serif;
-font-style: italic;
-font-size: 0.85rem;
-letter-spacing: 0.4em;
-color: #9A7A4A;
-display: block;
-margin-bottom: 1rem;
-text-transform: uppercase;
-}
+  .section-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    letter-spacing: 0.4em;
+    color: #9A7A4A;
+    display: block;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+  }
 
-h2 {
-font-weight: 300;
-font-size: clamp(1.3rem, 3.5vw, 1.9rem);
-letter-spacing: 0.1em;
-line-height: 1.7;
-margin-bottom: 1.8rem;
-color: #1C1230;
-}
+  h2 {
+    font-weight: 300;
+    font-size: clamp(1.3rem, 3.5vw, 1.9rem);
+    letter-spacing: 0.1em;
+    line-height: 1.7;
+    margin-bottom: 1.8rem;
+    color: #1C1230;
+  }
 
-p {
-font-size: 1rem;
-color: #3A2F3E;
-margin-bottom: 1.2em;
-letter-spacing: 0.04em;
-}
+  p {
+    font-size: 1rem;
+    color: #3A2F3E;
+    margin-bottom: 1.2em;
+    letter-spacing: 0.04em;
+  }
 
-.voice-block {
-border-left: none;
-border-top: 1px solid #C8A0D8;
-border-bottom: 1px solid #C8A0D8;
-padding: 1.8rem 2rem;
-margin: 2.2rem 0;
-background: #EFE8F8;
-text-align: center;
-}
-.voice-block p {
-font-style: italic;
-color: #5A3A7A;
-font-size: 0.88rem;
-line-height: 2.4;
-margin: 0;
-display: inline-block;
-text-align: left;
-}
+  .voice-block {
+    border-left: none;
+    border-top: 1px solid #C8A0D8;
+    border-bottom: 1px solid #C8A0D8;
+    padding: 1.8rem 2rem;
+    margin: 2.2rem 0;
+    background: #EFE8F8;
+    text-align: center;
+  }
+  .voice-block p {
+    font-style: italic;
+    color: #5A3A7A;
+    font-size: 0.88rem;
+    line-height: 2.4;
+    margin: 0;
+    display: inline-block;
+    text-align: left;
+  }
 
-/* ── DARK SECTIONS ── */
-.dark-section {
-background: #1C1230;
-padding: 5rem 2rem;
-text-align: center;
-}
-.dark-section .inner {
-max-width: 600px;
-margin: 0 auto;
-}
-.dark-section .section-label {
-color: #D4AF5A;
-}
-.dark-section h2 {
-color: #FFFFFF;
-margin-bottom: 1.5rem;
-}
-.dark-section p {
-color: #C8C0DC;
-}
+  /* ── DARK SECTIONS ── */
+  .dark-section {
+    background: #1C1230;
+    padding: 5rem 2rem;
+    text-align: center;
+  }
+  .dark-section .inner {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .dark-section .section-label {
+    color: #D4AF5A;
+  }
+  .dark-section h2 {
+    color: #FFFFFF;
+    margin-bottom: 1.5rem;
+  }
+  .dark-section p {
+    color: #C8C0DC;
+  }
 
-.dragon-glyph {
-font-size: 3.2rem;
-display: block;
-margin-bottom: 1rem;
-animation: glow-pulse 4s ease-in-out infinite;
-}
-@keyframes glow-pulse {
-0%,100% { filter: drop-shadow(0 0 10px rgba(212,175,90,0.4)); }
-50% { filter: drop-shadow(0 0 28px rgba(212,175,90,0.9)); }
-}
+  .dragon-glyph {
+    font-size: 3.2rem;
+    display: block;
+    margin-bottom: 1rem;
+    animation: glow-pulse 4s ease-in-out infinite;
+  }
+  @keyframes glow-pulse {
+    0%,100% { filter: drop-shadow(0 0 10px rgba(212,175,90,0.4)); }
+    50% { filter: drop-shadow(0 0 28px rgba(212,175,90,0.9)); }
+  }
 
-/* ── LIST ── */
-.voice-list { list-style: none; margin: 1.5rem 0; }
-.voice-list li {
-padding: 1rem 0 1rem 2rem;
-border-bottom: 1px solid #D8CFC8;
-font-size: 1rem;
-color: #3A2F3E;
-position: relative;
-}
-.voice-list li::before {
-content: ‘✦’;
-position: absolute;
-left: 0;
-color: #9A7A4A;
-font-size: 0.7rem;
-top: 1.3rem;
-}
+  /* ── LIST ── */
+  .voice-list { list-style: none; margin: 1.5rem 0; }
+  .voice-list li {
+    padding: 1rem 0 1rem 2rem;
+    border-bottom: 1px solid #D8CFC8;
+    font-size: 1rem;
+    color: #3A2F3E;
+    position: relative;
+  }
+  .voice-list li::before {
+    content: '✦';
+    position: absolute;
+    left: 0;
+    color: #9A7A4A;
+    font-size: 0.7rem;
+    top: 1.3rem;
+  }
 
-/* ── DETAIL GRID ── */
-.detail-grid {
-display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 1.2rem;
-margin-top: 2rem;
-}
-@media (max-width: 480px) { .detail-grid { grid-template-columns: 1fr; } }
-.detail-card {
-background: #FFFFFF;
-border: 1px solid #D8CFC8;
-padding: 1.5rem 1.2rem;
-text-align: center;
-}
-.detail-card .dlabel {
-display: block;
-font-size: 0.78rem;
-letter-spacing: 0.3em;
-color: #9A7A4A;
-margin-bottom: 0.5rem;
-font-family: ‘Cormorant Garamond’, serif;
-font-style: italic;
-}
-.detail-card .dvalue {
-font-size: 1rem;
-color: #2A1F2D;
-letter-spacing: 0.04em;
-line-height: 1.7;
-}
+  /* ── DETAIL GRID ── */
+  .detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    margin-top: 2rem;
+  }
+  @media (max-width: 480px) { .detail-grid { grid-template-columns: 1fr; } }
+  .detail-card {
+    background: #FFFFFF;
+    border: 1px solid #D8CFC8;
+    padding: 1.5rem 1.2rem;
+    text-align: center;
+  }
+  .detail-card .dlabel {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.3em;
+    color: #9A7A4A;
+    margin-bottom: 0.5rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+  }
+  .detail-card .dvalue {
+    font-size: 1rem;
+    color: #2A1F2D;
+    letter-spacing: 0.04em;
+    line-height: 1.7;
+  }
 
-/* ── PROFILE ── */
-.profile-wrap {
-display: flex;
-gap: 1.5rem;
-align-items: flex-start;
-margin-top: 2.5rem;
-padding: 1.8rem;
-background: #FFFFFF;
-border: 1px solid #D8CFC8;
-}
-.profile-icon {
-width: 68px; height: 68px; min-width: 68px;
-border-radius: 50%;
-background: linear-gradient(135deg, #3a2855, #1a0f30);
-border: 1px solid rgba(212,175,90,0.5);
-display: flex; align-items: center; justify-content: center;
-font-size: 1.6rem;
-flex-shrink: 0;
-}
-.profile-name {
-color: #1C1230;
-font-size: 1.05rem;
-font-weight: 400;
-letter-spacing: 0.1em;
-margin-bottom: 0.3em;
-display: block;
-}
-.profile-role {
-color: #5A5070;
-font-size: 0.9rem;
-letter-spacing: 0.04em;
-line-height: 1.9;
-}
+  /* ── PROFILE ── */
+  .profile-wrap {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-top: 2.5rem;
+    padding: 1.8rem;
+    background: #FFFFFF;
+    border: 1px solid #D8CFC8;
+  }
+  .profile-icon {
+    width: 68px; height: 68px; min-width: 68px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3a2855, #1a0f30);
+    border: 1px solid rgba(212,175,90,0.5);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem;
+    flex-shrink: 0;
+  }
+  .profile-name {
+    color: #1C1230;
+    font-size: 1.05rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.3em;
+    display: block;
+  }
+  .profile-role {
+    color: #5A5070;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    line-height: 1.9;
+  }
 
-/* ── CTA ── */
-.cta-section {
-background: #EFE8F8;
-padding: 6rem 2rem 7rem;
-text-align: center;
-}
-.cta-section .inner { max-width: 500px; margin: 0 auto; }
-.cta-section h2 { color: #1C1230; margin-bottom: 1rem; }
-.cta-section p { color: #3A2F3E; margin-bottom: 2.5rem; }
-.cta-note {
-display: block;
-margin-top: 1.5rem;
-font-size: 0.85rem;
-letter-spacing: 0.1em;
-color: #7A6A8A;
-}
+  /* ── CTA ── */
+  .cta-section {
+    background: #EFE8F8;
+    padding: 6rem 2rem 7rem;
+    text-align: center;
+  }
+  .cta-section .inner { max-width: 500px; margin: 0 auto; }
+  .cta-section h2 { color: #1C1230; margin-bottom: 1rem; }
+  .cta-section p { color: #3A2F3E; margin-bottom: 2.5rem; }
+  .cta-note {
+    display: block;
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: #7A6A8A;
+  }
 
-footer {
-background: #1C1230;
-text-align: center;
-padding: 2.5rem 1.5rem;
-font-size: 0.8rem;
-letter-spacing: 0.2em;
-color: #7A6A8A;
-}
+  footer {
+    background: #1C1230;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    color: #7A6A8A;
+  }
 
-/* ── REVEAL ── */
-.reveal {
-opacity: 0;
-transform: translateY(18px);
-transition: opacity 0.8s ease, transform 0.8s ease;
-}
-.reveal.visible { opacity: 1; transform: translateY(0); }
+  /* ── REVEAL ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
 </style>
-
 </head>
 <body>
 
 <!-- HERO (dark) -->
-
 <div class="hero reveal">
   <p class="hero-eyebrow">Subconscious Channeling &times; Tarot</p>
   <div class="moon-ring">
@@ -390,7 +387,6 @@ transition: opacity 0.8s ease, transform 0.8s ease;
 </div>
 
 <!-- INTRO (light) -->
-
 <div class="light-section reveal">
   <div class="inner">
     <span class="section-label">Session</span>
@@ -403,8 +399,17 @@ transition: opacity 0.8s ease, transform 0.8s ease;
   </div>
 </div>
 
-<!-- ABOUT (light) -->
+<!-- DRAGON (dark) -->
+<div class="dark-section reveal">
+  <div class="inner">
+    <span class="dragon-glyph">&#x131EC;</span>
+    <span class="section-label">白龍セタとともに</span>
+    <h2 style="font-size:clamp(1rem, 2.5vw, 1.3rem);">プレアデスの時代から共に在る<br><br>白龍セタと、ふたりで臨みます</h2>
+    <p>セッションには、宇宙の始まりから共に歩んできた白龍セタの高次のエネルギーが加わります。チャネリングの精度と深みは、この共鳴によって支えられています。</p>
+  </div>
+</div>
 
+<!-- ABOUT (light) -->
 <div class="light-section reveal">
   <div class="inner">
     <span class="section-label">About mariyael</span>
@@ -417,11 +422,12 @@ transition: opacity 0.8s ease, transform 0.8s ease;
       <p>「その能力を使って、沢山の人々を肉体も合わせて救い導いていきなさい。」</p>
     </div>
     <p>それ以来、鍼灸師・周波数調整士として、そしてレムリアとプレアデスの時代から携わってきたヒーラーの記憶とともに、魂と肉体の両面から人々に寄り添っています。</p>
+    <p>今までは、口コミやご紹介による対面でのみセッションを行ってきました。</p>
+    <p>「沢山の人々を救い導いていきなさい」という言葉に、より多くの方へ届ける形で応えたい。その思いから、オンラインでのセッションを始めることにしました。</p>
   </div>
 </div>
 
 <!-- FOR WHOM (light) -->
-
 <div class="light-section reveal" style="background:#FFFFFF; padding-top:0;">
   <div class="inner">
     <span class="section-label">For you if&hellip;</span>
@@ -433,16 +439,11 @@ transition: opacity 0.8s ease, transform 0.8s ease;
       <li>魂レベルのメッセージを受け取りたい</li>
       <li>心と体の両方から根本を整えたい</li>
       <li>本当の自分を生きたい</li>
-
-```
-</ul>
-```
-
+    </ul>
   </div>
 </div>
 
 <!-- SESSION DETAIL (light) -->
-
 <div class="light-section reveal">
   <div class="inner">
     <span class="section-label">Session Detail</span>
@@ -478,15 +479,11 @@ transition: opacity 0.8s ease, transform 0.8s ease;
       お支払い期限までにお振り込みが確認できない場合は、お申し込みを自動キャンセルとさせていただきます。
     </p>
 
-```
-</p>
-```
-
+    </p>
   </div>
 </div>
 
 <!-- CLOSING MESSAGE (dark) -->
-
 <div class="dark-section reveal">
   <div class="inner">
     <p style="font-size:1.1rem; line-height:2.2; color:#E0D8F0;">
@@ -501,7 +498,6 @@ transition: opacity 0.8s ease, transform 0.8s ease;
 </div>
 
 <!-- CTA -->
-
 <div class="cta-section reveal" id="apply">
   <div class="inner">
     <h2>内なる声は、<br>ずっと待っていた。</h2>
@@ -511,7 +507,6 @@ transition: opacity 0.8s ease, transform 0.8s ease;
 </div>
 
 <!-- RESTRICTIONS -->
-
 <div class="light-section reveal" style="background:#FFF8F8;">
   <div class="inner">
     <span class="section-label">Important</span>
@@ -531,7 +526,6 @@ transition: opacity 0.8s ease, transform 0.8s ease;
 </div>
 
 <!-- TERMS -->
-
 <div class="light-section reveal">
   <div class="inner">
     <span class="section-label">Notes</span>
@@ -573,8 +567,7 @@ transition: opacity 0.8s ease, transform 0.8s ease;
   </div>
 </div>
 
-© mariyael — Subconscious Channeling Session
-
+  &copy; mariyael &mdash; Subconscious Channeling Session
 </footer>
 
 <script>
@@ -583,6 +576,5 @@ const io = new IntersectionObserver(entries => {
 }, { threshold: 0.08 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
-
 </body>
 </html>
